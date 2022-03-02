@@ -13,7 +13,7 @@
 **Refer to [[Tutorial Videos]] for some video tutorials for ServerSigns in various languages!**
 
 ## See Also
-* [Configuration]
+* [[Configuration]]
 * [[Permissions]]
 * [[Command Reference]]
 * [[Frequently Asked Questions (FAQs)]]

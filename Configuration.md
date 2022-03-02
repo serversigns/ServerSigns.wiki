@@ -155,3 +155,28 @@ blocks:
 - SPRUCE_SIGN
 - SPRUCE_WALL_SIGN
 ```
+
+
+## Translations
+The **translations folder** (located at plugins/ServerSigns/translations) contains all the language files used in the translations system for ServerSigns messages. ServerSigns will load the language file that corresponds with the **language** value defined in the **config.yml**.
+
+### Defaults
+The plugin will generate **(and overwrite)** the supported default translation files ending in _default.yml on each server restart.
+Any unsupported languages with an _default.yml file present will be discarded.
+**You should never alter the default files**.
+
+### Custom Translation Files
+It is very easy to create a custom translation file for ServerSigns to use - all you need to do is **create a copy** of en_default.yml (or any other default file) and **rename the file** to <language>.yml (for example, en.yml de.yml fr.yml etc). Now simply **edit** the newly copied file and change any messages you wish; colour codes are fully supported, and leaving a message blank will cause it to be skipped when sending messages to clients.
+
+The following translations have been created by the community:
+* https://pastebin.com/iyvLvume - Slovak
+
+## External Dependencies ##
+Although ServerSigns does not explicitly require any other plugins to use, it is **highly recommended** to install [Vault](https://dev.bukkit.org/bukkit-plugins/vault) and one of the supported Permission/Economy plugins shown. By having Vault on your server it enables ServerSigns to become even more powerful & allows you to manipulate player permissions, groups & economy balances with a variety of tools and functions.
+
+## See Also
+* [[Installation]]
+* [[Permissions]]
+* [[Command Reference]]
+* [[Frequently Asked Questions (FAQs)]]
+* [[Tutorial Videos]]

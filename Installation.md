@@ -1,4 +1,4 @@
-## How to install ServerSigns ##
+## How to install ServerSigns
 
 1. Download the latest version of ServerSigns from [here](http://dev.bukkit.org/bukkit-plugins/serversigns/files/]
 2. Stop your server
@@ -12,8 +12,8 @@
 
 **Refer to [[Tutorial Videos]] for some video tutorials for ServerSigns in various languages!**
 
-##See Also##
-* [[Configuration]]
+## See Also
+* [Configuration]
 * [[Permissions]]
 * [[Command Reference]]
 * [[Frequently Asked Questions (FAQs)]]

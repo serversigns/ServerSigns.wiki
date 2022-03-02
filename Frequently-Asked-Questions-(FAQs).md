@@ -1,8 +1,8 @@
 ### How can I send a message to the player using the ServerSign?
 There are several ways you can send a player a message, but all involve the "/svs add" command. Here's a few examples:
-# /svs add <server> /tell <player> This is a message!
-# /svs add <message> This is a message! (supports colour codes, prefixed)
-# /svs add <blank> This is a message! (supports colour codes, no prefix)
+1. /svs add <server> /tell <player> This is a message!
+2. /svs add <message> This is a message! (supports colour codes, prefixed)
+3. /svs add <blank> This is a message! (supports colour codes, no prefix)
 
 ### Why can players not use ServerSigns I have created?
 Players must have permission(s) assigned to them before they can interact with ServerSigns - different permissions will be required depending on the ServerSign's set permission. Refer to [[Permissions]] for more details.

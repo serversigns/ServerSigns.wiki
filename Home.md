@@ -29,11 +29,11 @@ ServerSigns has been developed, maintained and regularly updated since 2011. Sta
 * **Basic scripting**: Implement if/else and return statements in commands on ServerSigns
 
 ##  Help Pages / Documentation 
-* Installation
-* Configuration
-* Permissions
-* Command Reference
-* Frequently Asked Questions (FAQs)
+* [[Installation]]
+* [[Configuration]]
+* [[Permissions]]
+* [[Command Reference]]
+* [[Frequently Asked Questions (FAQs)]]
 
 ## Reporting Bugs / Requesting Features
 When reporting bugs, requesting features, or providing any other constructive feedback that will require code alterations you **[must submit a ticket here](http://dev.bukkit.org/bukkit-plugins/serversigns/tickets/)** to have your voice heard and action taken (if required). Any topics of this nature that are presented through any other means will henceforth be **ignored**.

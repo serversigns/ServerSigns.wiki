@@ -1,4 +1,4 @@
-.descriptionRow { display: none; } .descriptionDiv { display: none; padding-left: 2em; } .expandSign { font-weight: bold; } .commandRow { cursor: pointer; transition: background-color 0.15s; } .commandRow:hover { background-color: rgb(220, 220, 220); } $(document).ready(function () { $('.commandRow').click(function () { var descRow = $(this).next(); var descDiv = descRow.find('> td > .descriptionDiv'); var expandElement = $(this).find('> td > .expandSign'); var toggled = false; expandElement.html() == "+" ? expandElement.html('–') : expandElement.html('+'); if (descRow.is(':hidden')) { descRow.toggle(); toggled = true; } descDiv.slideToggle(400, function () { if (!toggled) { if (descRow.is(':visible')) { descRow.toggle(); } } }); }); });CommandAliasesSyntaxDescription+ adda/svs add \[type\] \[params\] <_action_>Adds an action to a new or existing ServerSign
++ adda/svs add \[type\] \[params\] <_action_>Adds an action to a new or existing ServerSign
 
 **Type:**A type is defined in this format: **&lt;type&gt;**  
 Only 1 type should be defined per command  

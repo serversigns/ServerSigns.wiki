@@ -89,7 +89,7 @@ Available Conditional Operators:
 |placeholder                                     | %\<placeholder_key>%=\<value>[\|\<value>\|...] or %\<placeholder_key>%[\<\|>]\<value> ($see below) | The comparison of %\<placeholder_key>% with \<value> must be valid (More info see [PlaceholderApi](https://www.spigotmc.org/resources/placeholderapi.6245/)) |
 |scoreboard:hasTeam                              | hasTeam=\<value>[\|\<value>\|...]                                                                  | Verify that the player has joined one of the teams that match \<value>                                                                                       |
 
-* Please see the "timelimit" command reference further down for a detailed explanation of the date & time format
-^ An 'option menu' must be present on the ServerSign, where 'ID' is the menu's identifier & 'value'(s) are answer labels
-~ The <operator> parameter can be either '>' '<' or '=' and <amount> should be an integer
-$ The operator can be either '>' '<' or '='. If operator is '>' or '<' <value> should be a number else can be any value
+- \* Please see the "timelimit" command reference further down for a detailed explanation of the date & time format
+- ^ An 'option menu' must be present on the ServerSign, where 'ID' is the menu's identifier & 'value'(s) are answer labels
+- ~ The <operator> parameter can be either '>' '<' or '=' and <amount> should be an integer
+- $ The operator can be either '>' '<' or '='. If operator is '>' or '<' <value> should be a number else can be any value

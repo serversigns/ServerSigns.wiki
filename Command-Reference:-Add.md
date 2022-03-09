@@ -58,3 +58,38 @@ The following special parameters are replaced in the action string:
 | \<usesLimit> | the uses limit of the ServerSign              |
 | \<usesTally> | the tally of current uses                     |
 | \<usesLeft>  | number of uses remaining                      |
+
+## IF Statements
+
+
+IF Statements: 	A conditional IF statement is defined in this format: **<if> [!]conditional operator key:parameters**
+
+Only 1 operator key & parameter pair can be defined per statement; an operator key must always be given, parameters may be required (depending on the operator)
+
+Even if no parameters are provided, the ':' separator must be present at the end of the operator key.
+
+Prefixing an operator key with ! will make that conditional check negative, so it will execute its block if the condition is FALSE rather than TRUE.
+
+This statement should be concluded with an <endif> statement, although it is not strictly required.
+
+Available Conditional Operators:
+
+|Operator Key                                    | Parameters                                                                                         | Condition                                                                                                                                                    |
+| ---                                            | ---                                                                                                | ---                                                                                                                                                          |
+|hasPerm                                         | permission node                                                                                    | The player must have the specified permission node                                                                                                           |
+|isOp                                            | none                                                                                               | The player must be a server operator                                                                                                                         |
+|loopIs                                          | integer representing the loop number                                                               | The current loop must be as specified                                                                                                                        |
+|random                                          | percentage in the format \<number>%                                                                | The specified percentage chance                                                                                                                              |
+|usesTallyIs                                     | integer representing the uses tally                                                                | The uses tally must be as specified                                                                                                                          |
+|isBefore                                        | 13 character long date/time (*see below)                                                           | It must be before the specified date/time                                                                                                                    |
+|isAfter                                         | 13 character long date/time (*see below)                                                           | It must be after the specified date/time                                                                                                                     |
+|checkOption                                     | \<ID>=\<value>[\|\<value>\|...] (^see below)                                                       | The player must have chosen one of the specified answers                                                                                                     |
+|onlinePlayers                                   | \<operator>\<amount> (~see below)                                                                  | The number of players on the server must match the statement                                                                                                 |
+|nearbyPlayers                                   | \<radius>\<operator>\<amount> (~see below)                                                         | There must be \<amount> players within \<radius> blocks                                                                                                      |
+|placeholder                                     | %\<placeholder_key>%=\<value>[\|\<value>\|...] or %\<placeholder_key>%[\<\|>]\<value> ($see below) | The comparison of %\<placeholder_key>% with \<value> must be valid (More info see [PlaceholderApi](https://www.spigotmc.org/resources/placeholderapi.6245/)) |
+|scoreboard:hasTeam                              | hasTeam=\<value>[\|\<value>\|...]                                                                  | Verify that the player has joined one of the teams that match \<value>                                                                                       |
+
+* Please see the "timelimit" command reference further down for a detailed explanation of the date & time format
+^ An 'option menu' must be present on the ServerSign, where 'ID' is the menu's identifier & 'value'(s) are answer labels
+~ The <operator> parameter can be either '>' '<' or '=' and <amount> should be an integer
+$ The operator can be either '>' '<' or '='. If operator is '>' or '<' <value> should be a number else can be any value

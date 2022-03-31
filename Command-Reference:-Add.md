@@ -2,7 +2,8 @@
 |:---:|:---:|:---:|:---:|
 | add | a | /svs add \[type\] \[params\] <_action_> | Adds an action to a new or existing ServerSign |
 
-## Type:
+# Parameters
+## Type
 
 A type is defined in this format: **\<type>**<br>
 Only 1 type should be defined per command
@@ -24,7 +25,7 @@ Available types:
 | \<removepermission> | \<remperm>, \<remp> | The player has the permission _action_ permanently revoked |
 | \<canceltasks> | \<ctasks>, \<canceltask> | Removes all queued ServerSigns tasks for the player that MATCH the regular expression pattern _action_  <br>The regex pattern _action_ can be empty, in which case all queued tasks for the player are removed. |
 
-## Params:
+## Params
 
 A parameter (param) is defined in this format: **\[\<ParamId>:\<Value>\]**<br>
 Multiple different parameters can be defined in 1 command, but only 1 of each parameter type can be provided.
@@ -38,7 +39,7 @@ Available params:
 | ap  | "true" or "false" | Set whether this task should be immediately persisted to the disk (set to true for important tasks that should never be lost) |
 | click | "left", "right", or "both" | Set which type clicks will trigger this command's execution |
 
-## Action:
+## Action
 
 The string value that is used in the execution of this task.
 
@@ -63,7 +64,7 @@ The following special parameters are replaced in the _action_ string:
 | \<usesTally> | the tally of current uses |
 | \<usesLeft> | number of uses remaining |
 
-## IF Statements:
+### IF Statements
 
 A conditional IF statement is defined in this format: **\<if> \[!\]_conditional operator key_:_parameters_**
 
@@ -97,14 +98,14 @@ Available Conditional Operators:
 - ~ The \<operator> parameter can be either '>' '\<' or '=' and <amount> should be an integer
 - $ The operator can be either '>' '\<' or '='. If operator is '>' or '\<' <value> should be a number else can be any value
 
-## ENDIF Statements:
+### ENDIF Statements
 
 A conditional ENDIF statement is defined in this format: **\<endif>**
 
 This statement should follow an \<if> statement, and defines the scope of the aforementioned IF statement.
 
 
-## RETURN Statements:
+### RETURN Statements
 
 A conditional RETURN statement is defined in this format: **\<return>**
 
@@ -112,7 +113,8 @@ This statement should be used within the scope of an \<if> statement
 
 Once this statement is reached, the ServerSign will stop executing commands until the next interaction.
 
-## Std. Examples:
+# Examples
+## Standard Examples
 ```
 /svs add \<server> say This command is executed by console
 /svs add *say This command is executed by the player as if they're an op
@@ -140,7 +142,7 @@ Once this statement is reached, the ServerSign will stop executing commands unti
 /svs add \[click:both\] \<addPermission> permission.node
 ```
 
-## Cond. Examples:
+## Conditional Examples
 
 ```
 /svs add \<if> hasPerm:permission.node.example

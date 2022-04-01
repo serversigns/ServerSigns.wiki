@@ -4,14 +4,16 @@
 
 
 # Purpose
-The cancel event mode determines if/when the PlayerInteractEvent should be cancelled during ServerSigns execution. <br>
+The cancel event mode determines if/when the PlayerInteractEvent should be cancelled during ServerSigns execution.
 This is particularly useful for setting a ServerSign up on a redstone-producing block (like a button) - using the cancel event mode the admin can choose when the redstone signal should be emitted (i.e. only when the execution is successful).
 
 # Parameters
-## Mode
-The mode should be input as a literal string as shown below.
 
-Available Modes:
+| Parameter | Description |
+|:---:|:---:|
+| mode | The mode should be input as a literal string as shown below. |
+
+*Available Modes:*
 
 | Mode | Description |
 | --- | --- |

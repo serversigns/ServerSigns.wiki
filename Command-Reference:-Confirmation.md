@@ -4,14 +4,10 @@
 
 # Parameters
 
-## Boolean
-
-If set to true, confirmation will be required; if set to false, it will not be required.
-
-## Message
-
-The message that should be shown to the player when they are asked to confirm.
-
+| Parameter | Description |
+|:---:|:---:|
+| boolean | If set to true, confirmation will be required; if set to false, it will not be required. |
+| message | The message that should be shown to the player when they are asked to confirm. |
 
 # Examples
 

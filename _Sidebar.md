@@ -1,4 +1,9 @@
 - [Home](./)
+- [Installation](./Installation)
+- [Configuration](./Configuration)
+- [Permissions](./Permissions)
+- [Frequently Asked Questions (FAQs)](./Frequently-Asked-Questions-(FAQs))
+- [Tutorial Videos](./Tutorial-Videos)
 - [Command Reference](./Command-Reference)
   - [Add](./Command-Reference:-Add)
   - [Cancel](./Command-Reference:-Cancel)
@@ -35,11 +40,6 @@
   - [Time-Limit](./Command-Reference:-Time-Limit)
   - [Void](./Command-Reference:-Void)
   - [XP](./Command-Reference:-XP)
-- [Configuration](./Configuration)
-- [Frequently Asked Questions (FAQs)](./Frequently-Asked-Questions-(FAQs))
-- [Installation](./Installation)
-- [Permissions](./Permissions)
-- [Tutorial Videos](./Tutorial-Videos)
 
 ------
 [![Last Release](https://img.shields.io/github/v/release/serversigns/ServerSigns)](https://github.com/serversigns/ServerSigns/releases/latest)

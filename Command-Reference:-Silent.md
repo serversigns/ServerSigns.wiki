@@ -5,7 +5,7 @@
 # Parameters
 
 | Parameter | Description |
-|:---:|:---:|
+|:---:|---|
 | boolean | If set to true, the ServerSign will not send the player internal (non-command-defined) messages.  <br>If set to false, the ServerSign will send messages as normal. |
 
 # Examples

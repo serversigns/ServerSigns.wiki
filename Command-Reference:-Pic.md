@@ -5,11 +5,11 @@
 # Parameters
 
 | Parameter | Description |
-|:---:|:---:|
-| enchants | If set to true, all price item checks will ignore item enchantments. If set to false, compared items must have the same enchantments. |
-| lores | If set to true, all price item checks will ignore item lores. If set to false, compared items must have the same lores. |
-| name | If set to true, all price item checks will ignore the item name. If set to false, compared items must have the same name. |
-| durability | If set to true, all price item checks will ignore the item durability. If set to false, compared items must have the same durability. |
+|:---:|---|
+| enchants | If set to true, all price item checks will ignore item enchantments. <br>If set to false, compared items must have the same enchantments. |
+| lores | If set to true, all price item checks will ignore item lores. <br>If set to false, compared items must have the same lores. |
+| name | If set to true, all price item checks will ignore the item name. <br>If set to false, compared items must have the same name. |
+| durability | If set to true, all price item checks will ignore the item durability. <br>If set to false, compared items must have the same durability. |
 
 # Examples
 

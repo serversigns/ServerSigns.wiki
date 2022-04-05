@@ -1,9 +1,9 @@
-- [Home](/)
+- [Home](./)
 
 <details>
   <summary>Command Reference</summary>
 
-  - [Add](Command Reference: Add)
+  - [Add](Command-Reference:-Add)
   - [Cancel](Command Reference: Cancel)
   - [CancelPermission](Command Reference: CancelPermission)
   - [Confirmation](Command Reference: Confirmation)

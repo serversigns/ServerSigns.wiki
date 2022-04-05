@@ -1,11 +1,11 @@
 | Command | Aliases | Syntax | Description |
 |:---:|:---:|:---:|:---:|
-| timelimit | timel, tl | /svs timelimit \<minimum|@|-> \[maximum\] | Set the minimum & maximum date/time between which a ServerSign can be used |
+| timelimit | timel, tl | /svs timelimit \<minimum\|@\|-> \[maximum] | Set the minimum & maximum date/time between which a ServerSign can be used |
 
 # Parameters
 
 | Parameter | Description |
-|:---:|:---:|
+|:---:|---|
 | minimum\|@\|- | If set to @, the minimum timelimit will remain unchanged and only the maximum value will be changed.  <br>If set to -, both the minimum timelimit and the maximum timelimit will be removed from the ServerSign.  <br>Otherwise this parameter should be a date & time value in this format: DDMMYY,HHMMSS (details below) |
 | maximum | This parameter should be a date & time value in this format: DDMMYY,HHMMSS (details below) |
 
@@ -15,9 +15,10 @@ The date & time parameter should be a single 13 character string/word (no spaces
 
 # Examples
 
-```
-/svs timelimit 251115,120000 _Sets the minimum limit to 12pm on 25th November 2015_
-/svs timelimit 010116,000000 _Sets the minimum limit to Midnight on 1st January 2016_
-/svs timelimit @ 251216,235959 _Sets the maximum limit to 23:59:59 on 25th December 2016_
-/svs timelimit 010416,000000 060416,235959 _Sets the minimum limit to midnight on 1st April 2016, and maximum limit to 23:59:59 on 6th April 2016_
-```
+`/svs timelimit 251115,120000` _Sets the minimum limit to 12pm on 25th November 2015_
+
+`/svs timelimit 010116,000000` _Sets the minimum limit to Midnight on 1st January 2016_
+
+`/svs timelimit @ 251216,235959` _Sets the maximum limit to 23:59:59 on 25th December 2016_
+
+`/svs timelimit 010416,000000 060416,235959` _Sets the minimum limit to midnight on 1st April 2016, and maximum limit to 23:59:59 on 6th April 2016_

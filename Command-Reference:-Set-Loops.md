@@ -9,10 +9,10 @@ A looped ServerSign will execute all commands on the ServerSign once during each
 # Parameters
 
 | Parameter | Description |
-|:---:|:---:|
-| loop Activation | A looped ServerSign will begin iterating through executions after it has been triggered once. It will then block any more executions until the current loop is completed. |
-| loop Count | If set to '-1' then the ServerSign will have any existing loop data removed.  <br>If set to '0' then the ServerSign's loop will continue infinitely until destroyed or the server restarts.  <br>If set to any other values >0 then the ServerSign's loop will iterate this many times. |
-| loop Delay | Defines the time in seconds between each loop of the ServerSign (defaults to 60 seconds if undefined). |
+|:---:|---|
+| loop activation | A looped ServerSign will begin iterating through executions after it has been triggered once. It will then block any more executions until the current loop is completed. |
+| loop xount | If set to '-1' then the ServerSign will have any existing loop data removed.  <br>If set to '0' then the ServerSign's loop will continue infinitely until destroyed or the server restarts.  <br>If set to any other values >0 then the ServerSign's loop will iterate this many times. |
+| loop delay | Defines the time in seconds between each loop of the ServerSign (defaults to 60 seconds if undefined). |
 
 # Examples
 

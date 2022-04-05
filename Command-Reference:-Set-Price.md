@@ -5,7 +5,7 @@
 # Parameters
 
 | Parameter | Description |
-|:---:|:---:|
+|:---:|---|
 | cost | A floating point (or integer) value representing the monetary cost that should be charged to the player.  <br>If set to '0', the cost will be removed. |
 
 # Examples

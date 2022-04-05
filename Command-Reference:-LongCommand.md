@@ -9,9 +9,14 @@ Using this command toggles 'long' mode; while enabled, the admin is able to type
 # Examples
 
 ```
-/svs long _*toggles on_
-\<message> The maximum length for a single message in Minecraft is currently 100 characters, which is
+/svs long
+```
+ _toggles on_
+```
+<message> The maximum length for a single message in Minecraft is currently 100 characters, which is
 less than you get to put in a tweet on Twitter! Luckily you can add commands to ServerSigns that are
 longer than this by using the /svs long feature!
-/svs long_*toggles off, apply to a ServerSign_
+/svs long
 ```
+_toggles off, apply to a ServerSign_
+

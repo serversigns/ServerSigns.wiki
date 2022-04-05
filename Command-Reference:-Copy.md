@@ -5,7 +5,7 @@
 # Parameters
 
 | Parameter | Description |
-|:---:|:---:|
+|:---:|---|
 | persist | If set to true, the admin will be able to paste the copied ServerSign infinitely until set to false. |
 
 # Examples

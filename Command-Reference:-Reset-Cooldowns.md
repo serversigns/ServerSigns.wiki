@@ -5,7 +5,7 @@
 # Parameters
 
 | Parameter | Description |
-|:---:|:---:|
+|:---:|---|
 | player | The name of the player whose cooldowns you want to reset. |
 
 # Examples

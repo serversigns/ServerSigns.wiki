@@ -1,8 +1,6 @@
 - [Home](./)
 
-<details>
-  <summary>Command Reference</summary>
-
+- [Command Reference](./Command-Reference)
   - [Add](./Command-Reference:-Add)
   - [Cancel](./Command-Reference:-Cancel)
   - [CancelPermission](./Command-Reference:-CancelPermission)
@@ -38,9 +36,6 @@
   - [Time-Limit](./Command-Reference:-Time-Limit)
   - [Void](./Command-Reference:-Void)
   - [XP](./Command-Reference:-XP)
-
-</details>
-
 - [Configuration](./Configuration)
 - [Frequently Asked Questions (FAQs)](./Frequently-Asked-Questions-(FAQs))
 - [Installation](./Installation)

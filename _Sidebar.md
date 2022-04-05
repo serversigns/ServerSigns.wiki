@@ -41,3 +41,7 @@
 - [Installation](./Installation)
 - [Permissions](./Permissions)
 - [Tutorial Videos](./Tutorial-Videos)
+
+------
+[![Last Release](https://img.shields.io/github/v/release/serversigns/ServerSigns)](https://github.com/serversigns/ServerSigns/releases/latest)<br>
+[![Spigot](https://img.shields.io/spiget/version/10693?color=%23ed8106%20&label=Spigot)](https://www.spigotmc.org/resources/serversigns.10693/updates)

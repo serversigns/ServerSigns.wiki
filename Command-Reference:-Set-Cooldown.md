@@ -5,7 +5,7 @@
 # Parameters
 
 | Parameter | Description |
-|:---:|:---:|
+|:---:|---|
 | cooldown | An integer value representing the cooldown time in seconds (append optional time values: s\|m\|h\|d\|w\|mo to change the time unit) |
 
 # Examples

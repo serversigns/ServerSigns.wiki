@@ -5,7 +5,7 @@
 # Parameters
 
 | Parameter | Description |
-|:---:|:---:|
+|:---:|---|
 | persist | If set to true, the admin will be able to continuously click ServerSigns and view their information until set to false. |
 
 # Examples

@@ -11,7 +11,7 @@ This command allows administrators to create an 'option menu' from which a playe
 | Parameter | Description |
 |:---:|---|
 | ID | The identifying name for the desired 'option menu' - when used with the 'question' parameter, this will create a new 'option menu' with the defined ID. |
-| question\|Add\|Remove | These parameters can be abbreviated to q\|a\|r respectively.  <br>The 'question' parameter should be followed by a question to ask the player, and will created a new 'option menu' with the given ID, ready for answers to be added.  <br>The 'add' parameter should be followed by 1) an answer label (no spaces), and 2) the answer description (can contain spaces) - the player will be shown all of the answers defined using this command when, and will need to choose 1 using it's label.  <br>The 'remove' parameter should be followed by an existing answer label, and will remove the corresponding answer & description from the 'option menu'. |
+| question\|add\|remove | These parameters can be abbreviated to q\|a\|r respectively.  <br>The 'question' parameter should be followed by a question to ask the player, and will created a new 'option menu' with the given ID, ready for answers to be added.  <br>The 'add' parameter should be followed by 1) an answer label (no spaces), and 2) the answer description (can contain spaces) - the player will be shown all of the answers defined using this command when, and will need to choose 1 using it's label.  <br>The 'remove' parameter should be followed by an existing answer label, and will remove the corresponding answer & description from the 'option menu'. |
 
 # Examples
 

@@ -5,7 +5,7 @@
 # Parameters
 
 | Parameter | Description |
-|:---:|:---:|
+|:---:|---|
 | enchants | If set to true, all holding item checks will ignore item enchantments. If set to false, compared items must have the same enchantments. |
 | lores | If set to true, all holding item checks will ignore item lores. If set to false, compared items must have the same lores. |
 | name | If set to true, all holding item checks will ignore the item name. If set to false, compared items must have the same name. |

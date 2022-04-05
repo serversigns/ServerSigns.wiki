@@ -1,5 +1,4 @@
 - [Home](./)
-
 - [Command Reference](./Command-Reference)
   - [Add](./Command-Reference:-Add)
   - [Cancel](./Command-Reference:-Cancel)

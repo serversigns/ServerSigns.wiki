@@ -5,7 +5,7 @@
 # Parameters
 
 | Parameter | Description |
-|:---:|:---:|
+|:---:|---|
 | number of Uses | The ServerSign will remove itself (as a ServerSign, the actual block remains unchanged) after this defined number of uses has been reached.  <br>If set to '0', the use limit of the ServerSign will be removed. |
 
 # Examples

@@ -5,7 +5,7 @@
 # Parameters
 
 | Parameter | Description |
-|:---:|:---:|
+|:---:|---|
 | line number | An integer greater than 0 and less than the number of commands on the sign. |
 | new command | A command formatted & processed in the same manner as with **/svs add** |
 

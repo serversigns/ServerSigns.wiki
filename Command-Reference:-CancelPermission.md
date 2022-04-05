@@ -5,7 +5,7 @@
 # Parameters
 
 | Parameter | Description |
-|:---:|:---:|
+|:---:|---|
 | permission | The permission node that will be used when checking the player for a match. |
 | message | The message that should be shown to the player if they have the specified permission. |
 

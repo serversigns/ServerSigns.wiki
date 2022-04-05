@@ -6,6 +6,8 @@
 
 ```
 /svs select
-\*Click a ServerSign\*
-/svs add \<server> say This command is automatically applied!
+```
+*Click a ServerSign*
+```
+/svs add <server> say This command is automatically applied!
 ```

@@ -1,6 +1,4 @@
-
-
-- [Home](/wiki)
+- [Home](/)
 
 <details>
   <summary>Command Reference</summary>
